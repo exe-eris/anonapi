@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="crispEdges" role="img" aria-labelledby="title">
+<title id="title">Privateer captain with a black eyepatch and a scarlet macaw on his shoulder</title>
+<!-- Coat, turned collar, and brass buttons -->
+<path fill="#151825" d="M1 64v-7h4v-4h9v-3h10v-7h20v6h10v4h7v5h3v6z"/>
+<path fill="#834050" d="M2 64v-6l15-6 8 12zm40 0 6-14 13 7 3 7z"/>
+<path fill="#c16a62" d="m8 57 10-4 4 5-3 1-3-3-8 4zm40-5 9 3v3l-10-3z"/>
+<path fill="#e1ae64" d="m16 50 6-2 8 16h-4zm32-1 5 2-11 13h-4zM6 60h3v3H6zm49 0h3v3h-3z"/>
+<!-- Hair and a weathered, side-lit face -->
+<path fill="#24202a" d="M10 24h43v9h3v13h-3v6h-5v5h-9v3H25v-3h-7v-5h-6v-6H9z"/>
+<path fill="#70434a" d="M12 29h8v15h-3v6h-3v-9h-3zm37 0h4v11h-4z"/>
+<path fill="#b67159" d="M18 22h28v4h5v17h-4v6h-7v4H29v-2h-6v-5h-5z"/>
+<path fill="#df996e" d="M20 27h24v5h-5v7h5v4h-5v4H27v-4h-6z"/>
+<path fill="#f5bd88" d="M21 27h11v3H21zm1 11h6v3h-6zm11-5h3v6h3v2h-7z"/>
+<path fill="#704450" d="m34 40 6-1v3h-6zm9-1 4-3v3l-4 3z"/>
+<!-- Glinting eye beneath the brow and a hoop at the ear -->
+<path fill="#332935" d="M20 31h5v1h5v3h-5v-1h-5z"/>
+<path fill="#fcdfae" d="M21 35h8v2h-8z"/><path fill="#283239" d="M25 34h3v4h-3z"/>
+<path fill="#ffcc70" d="M13 40h2v4h3v-4h2v5h-2v2h-4v-2h-1z"/>
+<!-- Leather strap and black eyepatch -->
+<path fill="#382b35" d="m16 24 23 8 13-6v3l-13 7-24-9z"/>
+<path fill="#111219" d="M36 31h12v4l-3 3h-5l-4-4z"/>
+<!-- Swept moustache, forked beard, and silver strands -->
+<path fill="#45343a" d="m20 42 7 3 6-3 5 1 4-1 5 3 4-4v7l-5 5-6 1-4 6-4-3-6 1-5-8z"/>
+<path fill="#866057" d="m23 44 5 1 6-3v3l-6 3-5-2zm13 0 5-1 5 3-4 1zm-9 7 4 3v3l-4-3zm10 1 5-2-3 5h-2z"/>
+<path fill="#c89c7f" d="m26 45 6-2-2 2-4 1zm12 7 3-2-2 3z"/>
+<path fill="#c5826a" d="M33 48h7v1h-7z"/>
+<!-- Knotted crimson headscarf with torn tails. -->
+<path fill="#762e40" d="m10 24 13-3 25 2 5 3-3 4-17-3-14 1-6 3-4-2-1 8-5 5 2-12 4-4z"/>
+<path fill="#bd4b4a" d="m13 25 9-2 20 1 7 3-16-2-12 1-8 3zm-4 4-3 8 1-6zm1 1 3 1-1 7-3-3z"/>
+<!-- Gold-bound tricorne and a windswept feather -->
+<path fill="#131822" d="M0 12h4l3 5 8 2 8-12 8-3h9l7 5 4 8 9-5h3v7l-8 8-11 2-18-4-14 4-9-6z"/>
+<path fill="#324253" d="m16 21 9-12 9-3 7 2 8 12-14-3z"/>
+<path fill="#516073" d="m23 16 5-6 7-2 6 2-9 1z"/>
+<path fill="#bf8953" d="m4 17 10 5 20-5 16 4 11-7v4l-11 7-16-4-20 5-10-6z"/>
+<path fill="#f7cc82" d="m5 17 9 5 19-5v2l-19 5-9-5zm45 4 11-7v2l-11 7z"/>
+<path fill="#773a4c" d="m43 17 6-11 7-4h7l-3 6-5 1 2 1-7 3-4 6z"/>
+<path fill="#cf6a69" d="m46 15 5-9 7-3h4l-5 4-5 1 2 1z"/>
+<path fill="#f0a985" d="m47 14 6-8 6-2-6 4z"/>
+<path fill="#f2c579" d="M43 16h4v4h-4z"/>
+<!-- Ivory death’s head on the crown, with dark eye sockets and crossed bones. -->
+<g transform="translate(26 5)">
+<path fill="#202535" d="M3 1h8v2h2v6h-2v4H3V9H1V3h2z"/>
+<path fill="#f2e2ba" d="M4 2h6v1h2v5h-2v2H8V9H7v1H5V8H3V4h1z"/>
+<path fill="#272938" d="M4 5h3v2H5zm4 0h3l-1 2H8zM7 7h1v1H7z"/>
+<path fill="#e5d0a9" d="m0 9 13 5v1L0 11zm0 5 13-5v2L0 16z"/>
+</g>
+<!-- Scarlet macaw facing the captain, with hooked bill and folded blue wing. -->
+<g>
+<path fill="#191d29" d="M54 34h5v2h2v4l-1 2v6l3 10-4-2-2-5h-5l-2-4v-7h-3v-3h4v-2h3z"/>
+<path fill="#bb4248" d="M54 35h5v2h1v4l-2 2v5h-5l-2-4v-5h1v-3h2z"/>
+<path fill="#f36b50" d="M54 35h4v2h-5v3h-2v-3h3z"/>
+<path fill="#f1dca7" d="M52 37h4v3h-4zm-2 1h2v2h-3v2h-1v-3h2z"/>
+<path fill="#222332" d="M53 38h1v1h-1z"/>
+<path fill="#ebaf49" d="m55 41 4 1v4l-4-2z"/>
+<path fill="#25859a" d="m55 44 4 1 1 6-4-4z"/>
+<path fill="#405875" d="m56 48 3 2 3 7-3-3z"/>
+<path fill="#d29c67" d="M52 49h1v2h-2v1h-1v-2h2zm4 1h1v2h-3v-1h2z"/>
+</g>
+</svg>

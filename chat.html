@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chat · AnonAPI</title><link rel="icon" href="captain.svg?v=4">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="chat.css"><script defer src="chat.js"></script>
+</head>
+<body><main>
+<header><a class="brand" href="index.html"><img src="captain.svg" alt="">Anon<span>API</span></a><a href="index.html">← Home</a></header>
+<section class="console" aria-labelledby="chat-heading">
+<div class="bar"><h1 id="chat-heading">Model chat</h1></div>
+<div class="toolbar"><label for="model">Model</label><select id="model"><option value="glm-5.3-abliterated">GLM 5.3 Abliterated</option><option value="deepseek-4.1-1017">DeepSeek 4.1 1017</option></select></div>
+<div class="layout"><div class="conversation">
+<div class="terminal-frame"><div class="terminal-title"><span aria-hidden="true">▣</span> AnonAPI Terminal</div><div id="log" role="log" aria-label="Conversation" aria-live="polite"><div class="empty"><h2><span aria-hidden="true">&gt;</span> Ready for input</h2><p>Send your first message below.</p><span class="terminal-cursor" aria-hidden="true"></span></div></div></div>
+<form id="composer"><label for="message">Your message</label><textarea id="message" disabled rows="3" placeholder="Type a message…" required></textarea><div class="send-row"><small>Enter to send · Shift + Enter for a new line</small><button id="send" disabled>Send ↗</button></div></form>
+</div>
+<aside><h2>API exchange</h2><div class="endpoint"><strong>POST</strong> /v1/chat/completions</div><details open><summary>Request body</summary><pre id="request"></pre></details><details open><summary>Response body</summary><pre id="response"></pre></details><p id="status" role="status"></p></aside></div>
+</section></main></body></html>

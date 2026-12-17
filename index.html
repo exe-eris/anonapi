@@ -2,14 +2,226 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="referrer" content="no-referrer">
-<meta http-equiv="refresh" content="0;url=https://8100-agribsstg54i7iw3meccser5wa.instabox.tech/">
-<title>AnonAPI</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AnonAPI — Uncensored AI API</title>
+<meta name="description" content="AnonAPI serves uncensored, abliterated models (GLM 5.3, DeepSeek 4.1 1017) over an OpenAI-compatible API. Crypto-native (BTC/ETH/XMR/ZEC), Tor-friendly.">
+<link rel="canonical" href="https://anonapi.lol/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AnonAPI">
+<meta property="og:title" content="AnonAPI — Uncensored AI API">
+<meta property="og:description" content="Uncensored, abliterated models (GLM 5.3, DeepSeek 4.1 1017) over an OpenAI-compatible API. Pay in BTC/ETH/XMR/ZEC, reach us over Tor.">
+<meta property="og:url" content="https://anonapi.lol/">
+<meta property="og:image" content="https://anonapi.lol/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AnonAPI pixel-art pirate captain — uncensored AI API">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AnonAPI — Uncensored AI API">
+<meta name="twitter:description" content="Uncensored, abliterated models over an OpenAI-compatible API. Crypto + Tor.">
+<meta name="twitter:image" content="https://anonapi.lol/og.png">
+<meta name="theme-color" content="#e9e3d5">
+<link rel="icon" type="image/svg+xml" href="captain.svg?v=4">
 <style>
-:root{color-scheme:light dark}body{margin:0;min-height:100vh;display:grid;place-items:center;background:#f4efe3;color:#394b41;font:16px/1.6 system-ui,sans-serif}main{padding:32px;border:1px solid #c5bdaf;border-radius:14px;max-width:420px;margin:24px}h1{font:38px Georgia,serif;margin:0 0 12px}a{color:#386b63}p{margin:8px 0}
-</style>
-<script>window.location.replace('https://8100-agribsstg54i7iw3meccser5wa.instabox.tech/');</script>
-</head>
-<body><main><h1>AnonAPI</h1><p>Opening AnonAPI…</p><p><a href="https://8100-agribsstg54i7iw3meccser5wa.instabox.tech/">Continue to AnonAPI</a></p></main></body>
+:root{
+  --bg:#05070f; --panel:#0e1626; --panel2:#0a1220;
+  --ink:#dbe6ff; --dim:#8496b8; --gold:#f2c14e; --red:#e2564a;
+  --green:#3ddc97; --line:#25324c;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{
+  background:linear-gradient(180deg,#05070f,#04060d 60%,#02030a) fixed;
+  color:var(--ink);
+  font-family:"VT323",ui-monospace,"Courier New",monospace;
+  font-size:23px; line-height:1.4;
+  padding:26px 14px 0;
+}
+.scan{position:fixed;inset:0;pointer-events:none;z-index:60;
+  background:repeating-linear-gradient(to bottom, rgba(255,255,255,.05) 0 1px, rgba(0,0,0,0) 1px 3px)}
+.wrap{max-width:880px;margin:0 auto}
+.panel{
+  background:var(--panel);
+  border:4px solid var(--line);
+  box-shadow:0 0 0 4px #000, 10px 10px 0 0 #000, inset 0 0 0 3px #070c16;
+  padding:24px 22px 26px; margin:0 0 28px;
+}
+h1,h2,h3,.btn,.tag,.model-tag,.code-hdr,.pill,.presale{font-family:"Press Start 2P",ui-monospace,monospace;font-weight:400}
+/* green-circled presale link at the very top */
+.presale{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  width:184px;height:184px;margin:6px auto 36px;text-align:center;
+  font-size:11px;line-height:1.9;letter-spacing:.04em;text-decoration:none;
+  color:var(--green);background:#04070e;
+  border:5px solid var(--green);border-radius:50%;
+  box-shadow:0 0 0 4px #04070e, 0 0 0 8px var(--green), 0 0 26px rgba(61,220,151,.5);
+  animation:pulse 1.4s steps(2,end) infinite;
+}
+.presale:hover{background:var(--green);color:#04070e}
+@keyframes pulse{
+  0%,100%{box-shadow:0 0 0 4px #04070e, 0 0 0 8px var(--green), 0 0 16px rgba(61,220,151,.35)}
+  50%    {box-shadow:0 0 0 4px #04070e, 0 0 0 8px var(--green), 0 0 34px rgba(61,220,151,.8)}
+}
+.logo{width:150px;height:150px;margin:4px auto 8px;filter:drop-shadow(6px 6px 0 rgba(0,0,0,.6));animation:bob 1.8s steps(2,end) infinite}
+.logo svg{width:100%;height:100%;display:block}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.wordmark{font-size:clamp(20px,5.4vw,34px);margin:10px 0 8px;color:var(--gold);text-shadow:3px 3px 0 #000;letter-spacing:.02em}
+.wordmark span{color:var(--red)}
+.tag{color:var(--green);font-size:9px;letter-spacing:.14em;margin:0 0 16px}
+.hero{margin:0 0 20px;font-size:23px;color:var(--ink)}
+.hero b{color:var(--gold)}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:6px}
+.btn{display:inline-block;font-size:10px;text-decoration:none;color:#04060d;background:var(--gold);
+  border:3px solid #000;box-shadow:5px 5px 0 #000;padding:13px 15px}
+.btn.alt{background:var(--green)}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:6px 6px 0 #000}
+.btn:active{transform:translate(3px,3px);box-shadow:2px 2px 0 #000}
+h2{font-size:13px;color:var(--gold);margin:0 0 18px;text-shadow:2px 2px 0 #000}
+h3{font-size:12px;margin:0 0 6px;color:var(--ink)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{background:var(--panel2);border:3px solid var(--line);box-shadow:6px 6px 0 #000;padding:16px 16px 18px}
+.model-tag{color:var(--red);font-size:9px;margin:0 0 12px;letter-spacing:.06em}
+.card p{margin:0;color:var(--dim)}
+.card p strong{color:var(--ink)}
+ul.feat{list-style:none;margin:0 0 20px;padding:0}
+ul.feat li{padding:10px 0;border-bottom:2px dotted var(--line);display:flex;gap:12px;align-items:flex-start}
+ul.feat li:last-child{border-bottom:0}
+ul.feat b{font-family:"Press Start 2P";font-size:9px;color:var(--green);flex:0 0 92px;padding-top:4px}
+ul.feat span{color:var(--dim)}
+ul.feat em{color:var(--gold);font-style:normal}
+.code{background:#05090f;border:3px solid var(--line);box-shadow:5px 5px 0 #000}
+.code-hdr{background:var(--line);color:var(--ink);font-size:9px;padding:8px 12px}
+.code pre{margin:0;padding:14px;overflow-x:auto;font-family:"VT323",monospace;font-size:19px;color:var(--green)}
+.onion{margin:16px 0 0;color:var(--dim)}
+.onion code{color:var(--gold);background:#05090f;border:2px solid var(--line);padding:2px 6px}
+.soon{color:var(--red);font-family:"Press Start 2P";font-size:9px}
+.foot{text-align:center}
+.foot p{margin:0 0 12px;color:var(--dim)}
+.foot .plunder{display:inline-block;margin-top:6px;font-family:"Press Start 2P";font-size:10px;color:#04060d;background:var(--green);
+  border:3px solid #000;box-shadow:5px 5px 0 #000;padding:12px 14px;text-decoration:none}
+.pill{font-size:9px;color:var(--gold);letter-spacing:.16em;margin-top:14px}
+.sea{height:64px;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='16'><rect width='32' height='16' fill='%23071226'/><rect x='0' y='0' width='8' height='4' fill='%230d2b45'/><rect x='16' y='4' width='8' height='4' fill='%230d2b45'/><rect x='8' y='8' width='8' height='4' fill='%230a2136'/><rect x='24' y='12' width='8' height='4' fill='%230a2136'/></svg>") repeat-x;background-size:64px 32px;
+  image-rendering:pixelated;animation:wave 2s steps(4,end) infinite;border-top:4px solid #000;margin-top:6px}
+@keyframes wave{from{background-position:0 0}to{background-position:64px 0}}
+@media (max-width:520px){ body{font-size:21px} ul.feat b{flex-basis:74px} }
+body{padding-top:18px;background:radial-gradient(ellipse at 50% 0,#182940,#060912 70%) fixed}.scan{opacity:.22}.wrap{max-width:940px}.bridge{padding:0;overflow:hidden}.rail{display:flex;justify-content:space-between;align-items:center;background:#121e2e;padding:10px 16px;color:var(--gold);font:bold 13px monospace;letter-spacing:.08em}.rail a{color:var(--green)}.brief{display:grid;grid-template-columns:112px 1fr;gap:22px;align-items:start;padding:24px}.brief .logo{width:100%;height:auto;background:#121f32;border:3px ridge #58718a;padding:5px;animation:none}.brief .wordmark{margin-top:3px}.scene{position:relative;aspect-ratio:400/152;background:url(harbor.png) center/100% 100%;image-rendering:pixelated;overflow:hidden}.vessel{position:absolute;width:33.25%;left:37%;bottom:6%;animation:sail 9s steps(36) infinite alternate}.vessel img{width:100%;display:block;animation:rock 3s steps(8) infinite}.vessel i{position:absolute;left:47%;top:8%;width:13%;height:5%;background:#c75158;clip-path:polygon(0 0,100% 24%,67% 58%,97% 90%,0 74%);animation:flag .7s steps(3) infinite alternate}.beam{position:absolute;left:6.6%;top:20%;width:43%;height:39%;background:linear-gradient(90deg,#ffdd9580,transparent);clip-path:polygon(0 48%,100% 0,100% 100%);transform-origin:0 48%;animation:sweep 7s ease-in-out infinite alternate}.surf{position:absolute;inset:88% -4% 0;background:repeating-linear-gradient(176deg,transparent 0 9px,#80b2c633 10px 11px,transparent 12px 16px);animation:ripple 3s steps(12) infinite alternate}@keyframes sail{to{transform:translateX(12%)}}@keyframes rock{50%{transform:translateY(2%) rotate(1deg)}}@keyframes flag{to{transform:scaleY(.55) skewY(-9deg)}}@keyframes sweep{to{transform:scaleX(.07);opacity:.25}}@keyframes ripple{to{transform:translateX(3%)}}.paused *{animation-play-state:paused!important}.onion-scroll{max-width:100%;overflow-x:auto;margin-top:16px}.onion{display:flex;align-items:center;gap:8px;min-width:max-content;margin:0;white-space:nowrap}.onion code{font:clamp(12px,1.65vw,16px)/1.6 ui-monospace,monospace;white-space:nowrap}@media(max-width:600px){.brief{grid-template-columns:52px 1fr;gap:12px;padding:17px}.brief .hero,.brief .cta{margin-left:-64px}.brief .hero{margin-top:20px}.wordmark{font-size:23px}.tag{line-height:1.8}.cards{grid-template-columns:1fr}} @media(max-width:600px){.brief .wordmark{font-size:clamp(14px,3.8vw,23px)}}
+.rail{gap:clamp(12px,3vw,32px)}.rail>span{white-space:nowrap}.rail .rail-presale{flex:1;display:grid;place-items:center;min-height:36px;background:#172333;border:2px solid #64788d;border-bottom-color:#080e17;border-right-color:#080e17;box-shadow:2px 2px 0 #050a11;color:#51ff64;letter-spacing:.035em;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:2px}.rail .rail-presale:hover,.rail .rail-presale:focus-visible{background:#213247;color:#85ff91}.rail .rail-presale:active{transform:translate(1px,1px);box-shadow:none}.cta{align-items:center}.model-link{display:inline-flex;align-items:center;gap:.65em;min-height:44px;padding:9px 12px;border:2px solid;box-shadow:3px 3px #020710;text-decoration:none;font:bold 15px/1.2 monospace}.brass{background:#f1c574;color:#231c13;border-color:#ffe4ad #a77838 #a77838 #ffe4ad}.model-link span{font-size:18px}.model-link:hover{filter:brightness(1.15)}.model-link:active{transform:translate(1px,1px)}.model-link:focus-visible,.key-link:focus-visible{outline:2px solid white;outline-offset:3px}.card:target{border-color:#e4bc77}.key-link{color:var(--green);font:14px monospace}@media(max-width:600px){.model-link{width:100%}.model-link b{margin-left:auto}}.dashboard-cta{flex-basis:100%;display:flex;align-items:center;justify-content:space-between;min-height:54px;padding:10px 17px;border:2px solid #7ceaa0;background:#173d29;color:#baffca;text-decoration:none;font:700 14px ui-monospace,monospace;letter-spacing:.09em;box-shadow:4px 4px 0 #020710}.dashboard-cta:hover{background:#245637;color:#fff}.site-nav{padding:17px 20px}.site-nav-title{display:flex;align-items:baseline;gap:16px;margin-bottom:13px}.site-nav-title strong{color:#aaf4bd;font:700 12px ui-monospace,monospace;letter-spacing:.08em}.site-nav-title span{font:14px ui-monospace,monospace;color:#a0b1c5}.site-nav-links{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.site-nav-links a{display:flex;justify-content:space-between;padding:11px 12px;background:#101f1b;border:1px solid #315744;color:#dcece0;font:13px ui-monospace,monospace;text-decoration:none}.site-nav-links a:hover{border-color:#75e69b;background:#193a27;color:#baffca}.site-nav-links a span{color:#75e69b}@media(max-width:620px){.site-nav-title{display:block}.site-nav-title span{display:block;margin-top:4px}.site-nav-links{grid-template-columns:repeat(2,1fr)}}</style>
+<link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="dark.css">
+<script src="theme.js"></script>
+<style>
+@media(min-width:1000px){#fleet .cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.model-info{display:grid;grid-template-columns:minmax(0,1fr) clamp(42px,6vw,68px);align-items:center;gap:14px}
+.model-emblem{display:grid;place-items:center;aspect-ratio:1;border-radius:50%;border:1px solid currentColor;outline:1px solid color-mix(in srgb,currentColor 35%,transparent);outline-offset:-5px;color:#386b63;background:#386b630a}
+:is(#deepseek-41-1017,#deepseek-41-1017-uncensored) .model-emblem{color:#395b74;background:#395b740a}
+.model-emblem svg{width:54%;height:auto}
+:is(#deepseek-41-1017,#deepseek-41-1017-uncensored) svg{width:63%}
+html[data-theme="dark"] #fleet .model-emblem{color:#a2cfc6}
+html[data-theme="dark"] :is(#deepseek-41-1017,#deepseek-41-1017-uncensored) .model-emblem{color:#accde6}
+#fleet{border-radius:14px}#fleet h2{font:500 clamp(26px,3vw,38px)/1.15 Georgia,serif;letter-spacing:-.035em}#fleet h3 a{color:inherit;text-underline-offset:4px}
+#deepseek-41-1017-uncensored h3 a::after{content:"";position:absolute;inset:0;z-index:2}
+#fleet .card{position:relative;overflow:hidden;padding:0 20px 16px;border-radius:9px}.chart-art{position:relative;isolation:isolate;height:112px;margin:0 -20px 18px;overflow:hidden;background:linear-gradient(165deg,#284e61,#539587 68%,#aad3aa)}
+.chart-art:before{content:"";position:absolute;inset:-70%;background:repeating-radial-gradient(ellipse at 25% 60%,transparent 0 17px,#e2f8c650 18px 19px,transparent 20px 24px);transform:rotate(-12deg);animation:currents 12s ease-in-out infinite alternate}
+.chart-art img{position:absolute;bottom:9%;right:16%;height:80%;image-rendering:pixelated;filter:drop-shadow(0 4px 4px #112c3e66)}
+:is(#deepseek-41-1017,#deepseek-41-1017-uncensored) .chart-art{background:linear-gradient(135deg,#101e42,#386487 65%,#b99884)}:is(#deepseek-41-1017,#deepseek-41-1017-uncensored) img{animation:drift 6s ease-in-out infinite alternate}
+#glm-53 .chart-art i{position:absolute;right:18%;top:16%;width:58%;height:60%;background:linear-gradient(270deg,#ffeac6ae,transparent);clip-path:polygon(100% 4%,0 0,0 98%);transform-origin:100% 4%;animation:beacon 6s ease-in-out infinite alternate}
+#fleet .coming-soon{background:#292d30;color:#91999e}#fleet .coming-soon .chart-art,#fleet .coming-soon .model-emblem{filter:grayscale(1);opacity:.5}#fleet .coming-soon h3,#fleet .coming-soon p:not(.availability){color:#91999e}#fleet .coming-soon .availability{color:#accde6;font-weight:600;margin:0 0 8px}
+@keyframes currents{to{transform:translate(3%,2%) rotate(-9deg)}}@keyframes drift{to{transform:translateX(-15%) rotate(-3deg)}}@keyframes beacon{to{transform:scaleY(.25);opacity:.45}}
+@media(prefers-reduced-motion:reduce){.chart-art *,.chart-art:before{animation:none!important}}
+@media(pointer:fine){body,.wrap *{cursor:url("needle.svg") 4 3,auto}.wrap a,.wrap button,.wrap a *,.wrap button *{cursor:url("needle-active.svg") 4 3,pointer}}
+</style><style>.map-trail{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}.wrap{position:relative;z-index:1}.map-trail i{position:absolute;width:10px;height:3px;border-radius:3px;background:#000;animation:map-dot 2.6s ease-out forwards}@keyframes map-dot{0%,25%{opacity:.45}100%{opacity:0}}html[data-theme="dark"] .map-trail i{background:#fff}@media(prefers-reduced-motion:reduce){.map-trail{display:none}}</style><style>.island-chart{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;background:radial-gradient(ellipse at 38% 28%,#fbf5e4,#e5d3ae);opacity:.93}.map-trail{z-index:1}html[data-theme="dark"] .island-chart{background:radial-gradient(ellipse at 38% 28%,#252e2c,#12191c);opacity:.86}</style><style>
+.wrap .brief{padding:clamp(20px,4vw,42px);gap:24px}
+.brief .hero{max-width:40ch;margin:14px 0 22px}
+.brief .cta{gap:20px}
+@media(max-width:600px){.brief .hero,.brief .cta{margin-left:0}.brief .cta{gap:12px}}
+</style><link rel="stylesheet" href="voyage.css"></head>
+<body>
+<div class="voyage" aria-hidden="true">
+  <canvas></canvas>
+  <div class="voyage-float">
+    <div class="voyage-label">LOADING <output>0%</output>
+      <div class="voyage-log"><header>Captain’s log </header><div class="voyage-lines"></div></div>
+    </div>
+    <img src="pirate-ship.svg" alt="" fetchpriority="high">
+  </div>
+  <canvas></canvas>
+</div><canvas class="island-chart" aria-hidden="true"></canvas>
+<div class="scan"></div>
+<div class="wrap">
+
+<header class="panel bridge"><div class="rail"><span>⚓ AnonAPI</span><a class="rail-dashboard" href="app.html#chat">DASHBOARD ↗</a><a class="rail-tor" href="http://anonapila5wgcgxbipxqttwikidndymoyuqars727egbgs4ag4ekzuyd.onion/" target="_blank" rel="noopener" aria-label="Open AnonAPI onion site">TOR ↗</a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false">☾ <span>Dark</span></button></div><div class="scene" role="img" aria-label="A privateer sails through sunrise, daylight, sunset and moonlight over a one-minute harbor watch."><canvas width="560" height="212" style="display:block;width:100%;height:100%"></canvas></div><div class="brief"><div class="logo"><img src="captain.svg?v=4" width="64" height="64" style="display:block;width:100%;height:auto;image-rendering:pixelated" alt="Privateer captain with a black eyepatch and a scarlet macaw on his shoulder"></div><div>    <h1 class="wordmark">Anon<span>API</span></h1>
+    <p class="tag">UNCENSORED · ABLITERATED · CRYPTO-NATIVE</p>
+    <p class="hero">No refusals. No gatekeepers. <b>Uncensored, abliterated models</b> served over an OpenAI-compatible API — paid in crypto, reachable over Tor.</p>
+    <div class="cta">
+      <a class="model-link brass" href="app.html?model=deepseek/deepseek-v4.1-flash-1017-uncensored#chat"><span aria-hidden="true">✦</span>Start a chat <b aria-hidden="true">→</b></a>
+      <a class="key-link" href="app.html#keys">Get an API key</a>
+    </div>
+  </div></div></header>
+
+  <section class="panel" id="fleet">
+    <h2>Models</h2>
+    <div class="cards">
+      <article class="card" id="deepseek-41-1017-uncensored" tabindex="-1"><div class="chart-art" aria-hidden="true"><i></i><img src="privateer.png" alt=""></div>
+        <div class="model-info"><div>
+        <h3><a href="app.html?model=deepseek/deepseek-v4.1-flash-1017-uncensored#chat">DeepSeek 1214 Uncensored</a></h3>
+        <p class="model-tag">UNCENSORED · INSTANT</p>
+        <p>For longer reasoning and technical questions.</p>
+        </div>
+        <!-- deepseek mark from Lobe Icons -->
+        <span class="model-emblem" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd"><path d="M23.748 4.482c-.254-.124-.364.113-.512.234-.051.039-.094.09-.137.136-.372.397-.806.657-1.373.626-.829-.046-1.537.214-2.163.848-.133-.782-.575-1.248-1.247-1.548-.352-.156-.708-.311-.955-.65-.172-.241-.219-.51-.305-.774-.055-.16-.11-.323-.293-.35-.2-.031-.278.136-.356.276-.313.572-.434 1.202-.422 1.84.027 1.436.633 2.58 1.838 3.393.137.093.172.187.129.323-.082.28-.18.552-.266.833-.055.179-.137.217-.329.14a5.526 5.526 0 01-1.736-1.18c-.857-.828-1.631-1.742-2.597-2.458a11.365 11.365 0 00-.689-.471c-.985-.957.13-1.743.388-1.836.27-.098.093-.432-.779-.428-.872.004-1.67.295-2.687.684a3.055 3.055 0 01-.465.137 9.597 9.597 0 00-2.883-.102c-1.885.21-3.39 1.102-4.497 2.623C.082 8.606-.231 10.684.152 12.85c.403 2.284 1.569 4.175 3.36 5.653 1.858 1.533 3.997 2.284 6.438 2.14 1.482-.085 3.133-.284 4.994-1.86.47.234.962.327 1.78.397.63.059 1.236-.03 1.705-.128.735-.156.684-.837.419-.961-2.155-1.004-1.682-.595-2.113-.926 1.096-1.296 2.746-2.642 3.392-7.003.05-.347.007-.565 0-.845-.004-.17.035-.237.23-.256a4.173 4.173 0 001.545-.475c1.396-.763 1.96-2.015 2.093-3.517.02-.23-.004-.467-.247-.588zM11.581 18c-2.089-1.642-3.102-2.183-3.52-2.16-.392.024-.321.471-.235.763.09.288.207.486.371.739.114.167.192.416-.113.603-.673.416-1.842-.14-1.897-.167-1.361-.802-2.5-1.86-3.301-3.307-.774-1.393-1.224-2.887-1.298-4.482-.02-.386.093-.522.477-.592a4.696 4.696 0 011.529-.039c2.132.312 3.946 1.265 5.468 2.774.868.86 1.525 1.887 2.202 2.891.72 1.066 1.494 2.082 2.48 2.914.348.292.625.514.891.677-.802.09-2.14.11-3.054-.614zm1-6.44a.306.306 0 01.415-.287.302.302 0 01.2.288.306.306 0 01-.31.307.303.303 0 01-.304-.308zm3.11 1.596c-.2.081-.399.151-.59.16a1.245 1.245 0 01-.798-.254c-.274-.23-.47-.358-.552-.758a1.73 1.73 0 01.016-.588c.07-.327-.008-.537-.239-.727-.187-.156-.426-.199-.688-.199a.559.559 0 01-.254-.078c-.11-.054-.2-.19-.114-.358.028-.054.16-.186.192-.21.356-.202.767-.136 1.146.016.352.144.618.408 1.001.782.391.451.462.576.685.914.176.265.336.537.445.848.067.195-.019.354-.25.452z"/></svg></span>
+        </div>
+      </article>
+      <article class="card coming-soon" id="glm-53" aria-disabled="true" tabindex="-1"><div class="chart-art" aria-hidden="true"><i></i><img src="tower-day.png" alt=""></div>
+        <div class="model-info"><div>
+        <h3>GLM 5.3</h3>
+        <p class="availability">Coming soon</p>
+        <p class="model-tag">UNCENSORED</p>
+        <p>For writing, coding and research.</p>
+        </div>
+        <!-- zai mark from Lobe Icons -->
+        <span class="model-emblem" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd"><path d="M12.105 2L9.927 4.953H.653L2.83 2h9.276zM23.254 19.048L21.078 22h-9.242l2.174-2.952h9.244zM24 2L9.264 22H0L14.736 2H24z"/></svg></span>
+        </div>
+      </article>
+      <article class="card coming-soon" id="deepseek-41-1017" aria-disabled="true" tabindex="-1"><div class="chart-art" aria-hidden="true"><i></i><img src="privateer.png" alt=""></div>
+        <div class="model-info"><div>
+        <h3>DeepSeek 4.1 1017</h3>
+        <p class="availability">Coming soon</p>
+        <p class="model-tag">ABLITERATED</p>
+        <p>For longer reasoning and technical questions.</p>
+        </div>
+        <!-- deepseek mark from Lobe Icons -->
+        <span class="model-emblem" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd"><path d="M23.748 4.482c-.254-.124-.364.113-.512.234-.051.039-.094.09-.137.136-.372.397-.806.657-1.373.626-.829-.046-1.537.214-2.163.848-.133-.782-.575-1.248-1.247-1.548-.352-.156-.708-.311-.955-.65-.172-.241-.219-.51-.305-.774-.055-.16-.11-.323-.293-.35-.2-.031-.278.136-.356.276-.313.572-.434 1.202-.422 1.84.027 1.436.633 2.58 1.838 3.393.137.093.172.187.129.323-.082.28-.18.552-.266.833-.055.179-.137.217-.329.14a5.526 5.526 0 01-1.736-1.18c-.857-.828-1.631-1.742-2.597-2.458a11.365 11.365 0 00-.689-.471c-.985-.957.13-1.743.388-1.836.27-.098.093-.432-.779-.428-.872.004-1.67.295-2.687.684a3.055 3.055 0 01-.465.137 9.597 9.597 0 00-2.883-.102c-1.885.21-3.39 1.102-4.497 2.623C.082 8.606-.231 10.684.152 12.85c.403 2.284 1.569 4.175 3.36 5.653 1.858 1.533 3.997 2.284 6.438 2.14 1.482-.085 3.133-.284 4.994-1.86.47.234.962.327 1.78.397.63.059 1.236-.03 1.705-.128.735-.156.684-.837.419-.961-2.155-1.004-1.682-.595-2.113-.926 1.096-1.296 2.746-2.642 3.392-7.003.05-.347.007-.565 0-.845-.004-.17.035-.237.23-.256a4.173 4.173 0 001.545-.475c1.396-.763 1.96-2.015 2.093-3.517.02-.23-.004-.467-.247-.588zM11.581 18c-2.089-1.642-3.102-2.183-3.52-2.16-.392.024-.321.471-.235.763.09.288.207.486.371.739.114.167.192.416-.113.603-.673.416-1.842-.14-1.897-.167-1.361-.802-2.5-1.86-3.301-3.307-.774-1.393-1.224-2.887-1.298-4.482-.02-.386.093-.522.477-.592a4.696 4.696 0 011.529-.039c2.132.312 3.946 1.265 5.468 2.774.868.86 1.525 1.887 2.202 2.891.72 1.066 1.494 2.082 2.48 2.914.348.292.625.514.891.677-.802.09-2.14.11-3.054-.614zm1-6.44a.306.306 0 01.415-.287.302.302 0 01.2.288.306.306 0 01-.31.307.303.303 0 01-.304-.308zm3.11 1.596c-.2.081-.399.151-.59.16a1.245 1.245 0 01-.798-.254c-.274-.23-.47-.358-.552-.758a1.73 1.73 0 01.016-.588c.07-.327-.008-.537-.239-.727-.187-.156-.426-.199-.688-.199a.559.559 0 01-.254-.078c-.11-.054-.2-.19-.114-.358.028-.054.16-.186.192-.21.356-.202.767-.136 1.146.016.352.144.618.408 1.001.782.391.451.462.576.685.914.176.265.336.537.445.848.067.195-.019.354-.25.452z"/></svg></span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="panel" id="dock">
+    <h2>Build with AnonAPI</h2>
+    <ul class="feat">
+      <li><b>API</b><span>OpenAI-compatible requests with a familiar <em>base_url</em> and response shape.</span></li>
+      <li><b>WEIGHTS</b><span>Access <em>uncensored</em> and <em>abliterated</em> model options.</span></li>
+      <li><b>CRYPTO</b><span>Pay in <em>BTC &middot; ETH &middot; XMR &middot; ZEC</em> when checkout is available.</span></li>
+      <li><b>TOR</b><span>Reach the service through its <em>.onion</em> address.</span></li>
+    </ul>
+    <div class="code">
+      <div class="code-hdr">curl &mdash; OpenAI-compatible</div>
+<pre>curl https://anonapi.lol/v1/chat/completions \
+  -H "Authorization: Bearer $ANONAPI_KEY" \
+  -d '{"model":"deepseek-v4.1-flash-1017-abliterated",
+       "messages":[{"role":"user","content":"..."}]}'</pre>
+    </div>
+    <div class="onion-scroll"><p class="onion">Tor: <code>anonapila5wgcgxbipxqttwikidndymoyuqars727egbgs4ag4ekzuyd.onion</code>
+      <span class="soon" style="color:var(--green)">LIVE</span></p></div>
+  </section>
+
+  <footer class="panel foot">
+    <a class="plunder" href="http://anonapila5wgcgxbipxqttwikidndymoyuqars727egbgs4ag4ekzuyd.onion/" target="_blank" rel="noopener">VISIT ONION SITE</a>
+    <p class="pill">BTC &middot; ETH &middot; XMR &middot; ZEC &middot; TOR</p>
+  </footer>
+
+  <div class="sea"></div>
+</div>
+<script src="voyage.js"></script><script src="watch.js"></script><script src="chart-ink.js"></script><script src="island-chart.js"></script><script src="map-trail.js"></script></body>
 </html>
